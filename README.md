@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel IT (formerly Hofy & Deel DLM)](https://deel.com)**  
-
-  Global Device Lifecycle Management platform handling procurement, pre-configuration, international shipping, repairs, and offboarding retrieval for remote teams across 130+ countries.
-
-
-
-- **[Firstbase](https://firstbase.com)**  
-
-  End-to-end physical IT operations platform automating laptop provisioning, MDM enrollment, asset tracking, employee upgrades, and secure remote retrievals.
-
-
-
-- **[GroWrk](https://growrk.com)**  
-
-  Global IT asset management and logistics SaaS enabling distributed companies to procure, deploy, store, maintain, and recover employee hardware worldwide.
-
-
-
-- **[Rippling Device Management](https://rippling.com)**  
-
-  Unified workforce and IT platform that automatically orders, ships, configures via MDM, and remotely wipes employee laptops based on HR onboarding and offboarding triggers.
-
-
-
-- **[Oomnitza](https://oomnitza.com)**  
-
-  Enterprise Technology Management (ETM) platform providing unified asset lifecycle tracking, SaaS/hardware reconciliation, audit reporting, and automated offboarding workflows.
-
-
-
-- **[Allwhere](https://allwhere.co)**  
-
-  Workplace hardware logistics and asset lifecycle platform streamlining laptop procurement, global warehousing, Kitting, repairs, and offboarding retrievals.
-
-
-
-- **[Quipt](https://getquipt.com)**  
-
-  IT Asset Disposition (ITAD) and device lifecycle logistics platform focused on automated laptop retrievals, certified data erasure, refurbishment, and redeployment.
-
-
-
-- **[Kandji](https://kandji.io)**  
-
-  Modern Apple Device Management (MDM) and endpoint security platform featuring zero-touch deployment, automated app patching, and CIS compliance templates for macOS, iOS, and iPadOS.
-
-
-
-- **[Jamf Pro](https://jamf.com)**  
-
-  Industry-standard enterprise Apple Mobile Device Management solution offering zero-touch Automated Device Enrollment (ADE), inventory management, self-service app catalogs, and security enforcement.
-
-
-
-- **[JumpCloud Device Management](https://jumpcloud.com)**  
-
-  Cross-platform cloud directory and MDM solution unifying Windows, macOS, Linux, iOS, and Android device policies, patch management, and zero-trust user authentication.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel IT (formerly Hofy & Deel DLM)](https://deel.com)** | Global Device Lifecycle Management platform handling procurement, pre-configuration, international shipping, repairs, and offboarding retrieval for remote teams across 130+ countries. | **$49/user/month** (Starter Plan; hardware/rental billed separately) | **Free forever (Essentials Plan, $0/mo)** for basic global device procurement, asset visibility, and custom IT policies (hardware/store fees apply); no self-serve free trial for paid tiers. |
+| **[Firstbase](https://firstbase.com)** | End-to-end physical IT operations platform automating laptop provisioning, MDM enrollment, asset tracking, employee upgrades, and secure remote retrievals. | **$35–$60/employee/month** (Full Lifecycle, est. market rate) or **$50–$150/device** (Procurement only) | **No free tier or self-serve free trial**; evaluation is available via a scheduled sales demo and custom consultation. |
+| **[GroWrk](https://growrk.com)** | Global IT asset management and logistics SaaS enabling distributed companies to procure, deploy, store, maintain, and recover employee hardware worldwide. | **$449/month** base platform fee + **$10/seat/month** (Flex Plan for 50–100 workstations) | **Free forever (A La Carte Plan, $0/mo)** for platform dashboard and asset tracking (best for <50 employees; pay-as-you-go for orders, logistics, and retrievals). |
+| **[Rippling Device Management](https://rippling.com)** | Unified workforce and IT platform that automatically orders, ships, configures via MDM, and remotely wipes employee laptops based on HR onboarding and offboarding triggers. | **$8/user/month** (billed annually; modular add-ons billed separately) | **14-day free trial** for IT and Device Management features (no permanent free tier). |
+| **[Oomnitza](https://oomnitza.com)** | Enterprise Technology Management (ETM) platform providing unified asset lifecycle tracking, SaaS/hardware reconciliation, audit reporting, and automated offboarding workflows. | **~$10,000+/year** (est. enterprise annual contract, quote-based by asset volume) | **No self-serve free tier**; offers a **14–21 day (2–3 week) guided Proof of Concept (POC)** against sample environment data after sales qualification. |
+| **[Allwhere](https://allwhere.co)** | Workplace hardware logistics and asset lifecycle platform streamlining laptop procurement, global warehousing, Kitting, repairs, and offboarding retrievals. | **$0/month** base software fee + **~4% service fee** on hardware procurement (retrieval kits from ~$120) | **Free forever software access ($0/mo)** with pay-as-you-go logistics; includes a **Free IT Assessment** and pilot/trial account option upon consultation. |
+| **[Quipt](https://getquipt.com)** | IT Asset Disposition (ITAD) and device lifecycle logistics platform focused on automated laptop retrievals, certified data erasure, refurbishment, and redeployment. | **Custom enterprise quote** (varies by inventory volume and channel integrations) | **No public free tier or self-serve free trial**; evaluation is available via a scheduled consultation and live demo. |
+| **[Kandji](https://kandji.io)** | Modern Apple Device Management (MDM) and endpoint security platform featuring zero-touch deployment, automated app patching, and CIS compliance templates for macOS, iOS, and iPadOS. | **~$2.50–$7.00/device/month** ($30–$80+/device/year est., billed annually) | **14-day free trial** covering Endpoint Management, EDR, Vulnerability Management, and Workforce Identity (no permanent free tier). |
+| **[Jamf Pro](https://jamf.com)** | Industry-standard enterprise Apple Mobile Device Management solution offering zero-touch Automated Device Enrollment (ADE), inventory management, self-service app catalogs, and security enforcement. | **$5.75/device/month** (Mobile) or **$12.50/device/month** (Jamf for Mac; 25-device minimum; Jamf Now from **$4/device/month**) | **14-day free trial** for Jamf Pro/Business tiers; **Jamf Now** offers a **free forever tier for up to 3 devices**. |
+| **[JumpCloud Device Management](https://jumpcloud.com)** | Cross-platform cloud directory and MDM solution unifying Windows, macOS, Linux, iOS, and Android device policies, patch management, and zero-trust user authentication. | **$9/user/month** (billed annually) or **$11/user/month** (billed monthly) | **30-day full platform free trial** for new accounts (legacy free tier of up to 10 users & 10 devices is grandfathered for pre-Feb 2024 accounts only). |
 
 
 
