@@ -57,78 +57,78 @@ The global **Device Lifecycle Management (DLM)** and **Managed Device Lifecycle 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Ansible](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
+- **[Ansible](https://github.com/ansible/ansible)** [![GitHub_Stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Agentless open-source IT automation tool widely used for declarative workstation provisioning, OS hardening, and repeatable software configuration across Linux, macOS, and Windows.
 
-- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Open-source operating system instrumentation framework exposing hardware specs, installed packages, disk encryption status, and security posture across macOS, Windows, and Linux as SQL tables.
 
-- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Leading open-source Infrastructure Resource Modeling (IRM) and Data Center Infrastructure Management (DCIM) platform for tracking servers, network hardware, racks, and IP assets.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Open-source unified XDR and SIEM platform providing endpoint security monitoring, vulnerability detection, configuration assessment, and compliance reporting across corporate device fleets.
 
-- **[SaltStack (Salt Project)](https://github.com/saltstack/salt)** [![GitHub stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
+- **[SaltStack (Salt Project)](https://github.com/saltstack/salt)** [![GitHub_Stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
   Event-driven open-source infrastructure and endpoint configuration management engine used to enforce desired OS state, software baselines, and security patches across device fleets.
 
-- **[Snipe-IT](https://github.com/snipe/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers)  
+- **[Snipe-IT](https://github.com/snipe/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers)  
   Flagship open-source IT Asset Management (ITAM) system built on Laravel for tracking physical devices, serial numbers, accessories, software licenses, checkout histories, and depreciation.
 
-- **[Netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** [![GitHub stars](https://img.shields.io/github/stars/netbootxyz/netboot.xyz?style=social&color=white)](https://github.com/netbootxyz/netboot.xyz/stargazers)  
+- **[Netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** [![GitHub_Stars](https://img.shields.io/github/stars/netbootxyz/netboot.xyz?style=social&color=white)](https://github.com/netbootxyz/netboot.xyz/stargazers)  
   Open-source PXE network booting environment enabling IT engineers to boot and install multiple OS installers and diagnostic/wipe utilities over the network.
 
-- **[Homebox](https://github.com/sysadminsmedia/homebox)** [![GitHub stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
+- **[Homebox](https://github.com/sysadminsmedia/homebox)** [![GitHub_Stars](https://img.shields.io/github/stars/sysadminsmedia/homebox?style=social&color=white)](https://github.com/sysadminsmedia/homebox/stargazers)  
   Fast, lightweight, self-hosted inventory and asset organization system written in Go with label printing and maintenance tracking.
 
-- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
+- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub_Stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
   Full-featured open-source remote computer management web portal supporting Intel AMT hardware-level KVM, remote terminal, file transfer, and cross-platform device inventory.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   Open-source cross-platform device management and telemetry platform built on Osquery supporting macOS, Windows, Linux, and ChromeOS MDM policies, vulnerability detection, and GitOps workflows.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Comprehensive open-source IT Asset Management (ITAM), CMDB, and ITSM service desk suite featuring automated hardware/software inventory, lifecycle states, and financial tracking.
 
-- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
+- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub_Stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
   Open-source Remote Monitoring & Management (RMM) platform built with Django and Vue offering remote shell access, patch management, script execution, and hardware inventory for Windows/Linux/macOS.
 
-- **[Komiser](https://github.com/tailwarden/komiser)** [![GitHub stars](https://img.shields.io/github/stars/tailwarden/komiser?style=social&color=white)](https://github.com/tailwarden/komiser/stargazers)  
+- **[Komiser](https://github.com/tailwarden/komiser)** [![GitHub_Stars](https://img.shields.io/github/stars/tailwarden/komiser?style=social&color=white)](https://github.com/tailwarden/komiser/stargazers)  
   Open-source cloud and infrastructure asset inventory platform providing unified visibility and cost governance across distributed environments.
 
-- **[Munki](https://github.com/munki/munki)** [![GitHub stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
+- **[Munki](https://github.com/munki/munki)** [![GitHub_Stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
   Battle-tested open-source software deployment and lifecycle management tool for macOS enabling automated installation, updates, and removal of applications and packages.
 
-- **[ShredOS](https://github.com/PartialVolume/shredos.x86_64)** [![GitHub stars](https://img.shields.io/github/stars/PartialVolume/shredos.x86_64?style=social&color=white)](https://github.com/PartialVolume/shredos.x86_64/stargazers)  
+- **[ShredOS](https://github.com/PartialVolume/shredos.x86_64)** [![GitHub_Stars](https://img.shields.io/github/stars/PartialVolume/shredos.x86_64?style=social&color=white)](https://github.com/PartialVolume/shredos.x86_64/stargazers)  
   Specialized, open-source bootable Linux distribution engineered for certified, NIST 800-88 / DoD-compliant secure disk wiping during device offboarding and IT Asset Disposition (ITAD).
 
-- **[Shelf (`shelf-nu/shelf.nu`)](https://github.com/shelf-nu/shelf.nu)** [![GitHub stars](https://img.shields.io/github/stars/shelf-nu/shelf.nu?style=social&color=white)](https://github.com/shelf-nu/shelf.nu/stargazers)  
+- **[Shelf (`shelf-nu/shelf.nu`)](https://github.com/shelf-nu/shelf.nu)** [![GitHub_Stars](https://img.shields.io/github/stars/shelf-nu/shelf.nu?style=social&color=white)](https://github.com/shelf-nu/shelf.nu/stargazers)  
   Modern, open-source QR-code-based physical asset tracking and equipment checkout platform built with Remix and PostgreSQL.
 
-- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
+- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
   Fast, API-first open-source Apple Mobile Device Management server written in Go supporting Apple Business Manager Automated Device Enrollment (ADE), VPP apps, and configuration profiles.
 
-- **[Ralph](https://github.com/allegro/ralph)** [![GitHub stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
+- **[Ralph](https://github.com/allegro/ralph)** [![GitHub_Stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
   Full-featured open-source Asset Management, DCIM, and CMDB system developed by Allegro for tracking hardware lifecycles, warranties, purchase orders, and data center equipment.
 
-- **[FOG Project](https://github.com/FOGProject/fogproject)** [![GitHub stars](https://img.shields.io/github/stars/FOGProject/fogproject?style=social&color=white)](https://github.com/FOGProject/fogproject/stargazers)  
+- **[FOG Project](https://github.com/FOGProject/fogproject)** [![GitHub_Stars](https://img.shields.io/github/stars/FOGProject/fogproject?style=social&color=white)](https://github.com/FOGProject/fogproject/stargazers)  
   Free, open-source network computer cloning and management suite enabling IT teams to image, provision, and wipe bare-metal Windows and Linux workstations via PXE boot.
 
-- **[Clonezilla](https://github.com/stevenshiau/clonezilla)** [![GitHub stars](https://img.shields.io/github/stars/stevenshiau/clonezilla?style=social&color=white)](https://github.com/stevenshiau/clonezilla/stargazers)  
+- **[Clonezilla](https://github.com/stevenshiau/clonezilla)** [![GitHub_Stars](https://img.shields.io/github/stars/stevenshiau/clonezilla?style=social&color=white)](https://github.com/stevenshiau/clonezilla/stargazers)  
   Industry-standard open-source partition and disk imaging/cloning solution used for bare-metal workstation provisioning, backup, and rapid hardware redeployment.
 
-- **[Santa (North Pole Security / Google)](https://github.com/northpolesec/santa)** [![GitHub stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
+- **[Santa (North Pole Security / Google)](https://github.com/northpolesec/santa)** [![GitHub_Stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
   Open-source binary authorization and device security system for macOS monitoring process executions and enforcing allowlist/blocklist policies across corporate laptops.
 
-- **[Zentral](https://github.com/zentralopensource/zentral)** [![GitHub stars](https://img.shields.io/github/stars/zentralopensource/zentral?style=social&color=white)](https://github.com/zentralopensource/zentral/stargazers)  
+- **[Zentral](https://github.com/zentralopensource/zentral)** [![GitHub_Stars](https://img.shields.io/github/stars/zentralopensource/zentral?style=social&color=white)](https://github.com/zentralopensource/zentral/stargazers)  
   Open-source event-driven endpoint security and inventory orchestration framework unifying Santa, Osquery, Munki, and Apple MDM telemetry into actionable alerts.
 
-- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
+- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
   Minimalist, scalable, cloud-native Apple MDM protocol server written in Go designed as a modern microservice foundation for managing macOS, iOS, and tvOS fleets.
 
-- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-server)** [![GitHub stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-server/stargazers)  
+- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-server)** [![GitHub_Stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-server/stargazers)  
   Mature open-source hardware and software inventory and package deployment system scanning Windows, Linux, macOS, and Android endpoints over the network.
 
 ---
